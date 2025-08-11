@@ -1,0 +1,7 @@
+Berikut untuk dijalankan di google colab
+
+1. !pip install ultralytics
+
+2. from ultralytics.data.converter import convert_segment_masks_to_yolo_seg
+   # For datasets like COCO with 80 classes
+   convert_segment_masks_to_yolo_seg(masks_dir="/content/1/", output_dir="/content/2/", classes=1)
